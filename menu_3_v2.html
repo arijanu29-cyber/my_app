@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JAYAA KITCHEN Menu</title>
+  <style>
+    body {
+      font-family: "Georgia", serif;
+      background: #fdfaf6;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .pamphlet {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px 40px;
+      background: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 25px;
+      color: #6b3e26;
+      text-transform: uppercase;
+      border-bottom: 4px double #6b3e26;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    h2 {
+      background: #800020;
+      color: #fff;
+      padding: 8px 12px;
+      margin: 20px 0 10px 0;
+      font-size: 1.3em;
+      letter-spacing: 0.5px;
+    }
+
+    .menu-section {
+      columns: 2;
+      column-gap: 50px;
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      break-inside: avoid;
+      padding: 3px 0;
+      border-bottom: 1px dotted #ccc;
+      font-size: 1em;
+    }
+
+    .name {
+      font-weight: 500;
+    }
+
+    .price {
+      color: #6b3e26;
+      font-weight: bold;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+      .pamphlet {
+        box-shadow: none;
+        padding: 20px;
+      }
+      h1 {
+        margin-top: 0;
+      }
+    }
+
+    @media(max-width: 700px) {
+      .menu-section {
+        columns: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="pamphlet">
+    <img src="C:\Users\User\Jayaa_Kitchen\Logo_2.jpg" alt="Jayaa Kitchen Logo" style="display: block; margin: 0 auto; max-width: 50%; height: auto;">
+    <h1>Menu</h1>
+<marquee direction="left" behavior="scroll" scrollamount="5">
+  Welocme to Jayaa Kitchen Hong Kong!
+</marquee>
+    <!-- Chats -->
+    <h2>Chats / Snacks</h2>
+    <div class="menu-section">
+      <div class="item"><span class="name">001   - Vada Pav</span><span class="price">48</span></div>
+      <div class="item"><span class="name">002   - Samosa Chat</span><span class="price">60</span></div>
+      <div class="item"><span class="name">003   - Dahi Puri</span><span class="price">60</span></div>
+      <div class="item"><span class="name">004   - Sev Puri</span><span class="price">60</span></div>
+      <div class="item"><span class="name">005   - Bhel Puri</span><span class="price">60</span></div>
+      <div class="item"><span class="name">006   - Alu Jeera</span><span class="price">59</span></div>
+      <div class="item"><span class="name">007   - Cheese Pav Bhaji</span><span class="price">97</span></div>
+      <div class="item"><span class="name">008   - Masal Pav Bhaji</span><span class="price">108</span></div>
+      <div class="item"><span class="name">009   - Masala Pav</span><span class="price">79</span></div>
+      <div class="item"><span class="name">010   - Extra Pav (2pc)</span><span class="price">20</span></div>
+      <div class="item"><span class="name">011   - Pani Puri</span><span class="price">69</span></div>
+      <div class="item"><span class="name">012   - Roasted Papad (1pc)</span><span class="price">12</span></div>
+      <div class="item"><span class="name">013   - Masala Papad (1pc)</span><span class="price">16</span></div>
+      <div class="item"><span class="name">014   - Pav Bhaji</span><span class="price">75</span></div>
+      <div class="item"><span class="name">015   - Masala Vada</span><span class="price">22</span></div>
+      <div class="item"><span class="name">016   - Medu Vada</span><span class="price">50</span></div>
+      <div class="item"><span class="name">017   - Aloo Bonda</span><span class="price">30</span></div>
+      <div class="item"><span class="name">018   - Mix Veg Pakora</span><span class="price">65</span></div>
+      <div class="item"><span class="name">019   - Paneer Pakora</span><span class="price">89</span></div>
+      <div class="item"><span class="name">020   - Puri Bhajji</span><span class="price">82</span></div>
+      <div class="item"><span class="name">021   - Chola Batura</span><span class="price">89</span></div>
+    </div>
+
+    <!-- Dosa Station -->
+    <h2>Dosa Station</h2>
+    <div class="menu-section">
+      <div class="item"><span class="name">022   - Cheese Uttappam</span><span class="price">72</span></div>
+      <div class="item"><span class="name">023   - Mix Uttappam</span><span class="price">69</span></div>
+      <div class="item"><span class="name">024   - Coconut Uttappam</span><span class="price">62</span></div>
+      <div class="item"><span class="name">025   - Plain Dosa</span><span class="price">55</span></div>
+      <div class="item"><span class="name">026   - Uttappam</span><span class="price">75</span></div>
+      <div class="item"><span class="name">027   - Uttappam Onion/Tomato (Extra +19)</span><span class="price">79</span></div>
+      <div class="item"><span class="name">028   - Masala Dosa</span><span class="price">69</span></div>
+      <div class="item"><span class="name">029   - Paper Dosa</span><span class="price">79</span></div>
+      <div class="item"><span class="name">030   - Paper Masala Dosa</span><span class="price">89</span></div>
+      <div class="item"><span class="name">031   - Rava Dosa</span><span class="price">69</span></div>
+      <div class="item"><span class="name">032   - Rava Onion Dosa</span><span class="price">79</span></div>
+      <div class="item"><span class="name">033   - Mysore Dosa</span><span class="price">68</span></div>
+      <div class="item"><span class="name">034   - Mysore Special Dosa</span><span class="price">79</span></div>
+      <div class="item"><span class="name">035   - Cheese Dosa</span><span class="price">69</span></div>
+      <div class="item"><span class="name">036   - Cheese Masala Dosa</span><span class="price">79</span></div>
+    </div>
+
+    <!-- Curry -->
+    <h2>Curry</h2>
+    <div class="menu-section">
+      <div class="item"><span class="name">037   - Dal Fry</span><span class="price">59</span></div>
+      <div class="item"><span class="name">038   - Dal Makhani</span><span class="price">59</span></div>
+      <div class="item"><span class="name">039   - Chana Masala</span><span class="price">69</span></div>
+      <div class="item"><span class="name">040   - Paneer Tikka Masala</span><span class="price">99</span></div>
+      <div class="item"><span class="name">041   - Mushroom Paneer Masala</span><span class="price">99</span></div>
+      <div class="item"><span class="name">042   - Paneer Butter Masala</span><span class="price">89</span></div>
+      <div class="item"><span class="name">043   - Veg Manchurian</span><span class="price">80</span></div>
+      <div class="item"><span class="name">044   - Veg Kolapuri</span><span class="price">85</span></div>
+    </div>
+
+    <!-- Bread -->
+    <h2>Bread</h2>
+    <div class="menu-section">
+      <div class="item"><span class="name">045   - Chapati (2pc)</span><span class="price">20</span></div>
+      <div class="item"><span class="name">046   - Big Parotha (1pc)</span><span class="price">15</span></div>
+      <div class="item"><span class="name">047   - Butter Parotha (1pc)</span><span class="price">19</span></div>
+      <div class="item"><span class="name">048   - Aloo/Gobi Paratha with Curd (1pc)</span><span class="price">49</span></div>
+      <div class="item"><span class="name">049   - Paneer Paratha with Curd (1pc)</span><span class="price">59</span></div>
+      <div class="item"><span class="name">050   - Gobi Paratha</span><span class="price">49</span></div>
+      <div class="item"><span class="name">051   - Mini Paarota (3pcs)</span><span class="price">65</span></div>
+      <div class="item"><span class="name">052   - Butter Parotha (1pc)</span><span class="price">22</span></div>
+      <div class="item"><span class="name">053   - Butter Chapati (2pc)</span><span class="price">30</span></div>
+      <div class="item"><span class="name">054   - Poori (4pcs)</span><span class="price">39</span></div>
+    </div>
+
+    <!-- Rice & Noodles -->
+    <h2>Rice / Noodles</h2>
+    <div class="menu-section">
+      <div class="item"><span class="name">055   - Tawa Pulao</span><span class="price">89</span></div>
+      <div class="item"><span class="name">056   - Kashmiri Pulao</span><span class="price">89</span></div>
+      <div class="item"><span class="name">057   - Hyderabadi Pulao</span><span class="price">89</span></div>
+      <div class="item"><span class="name">058   - Jeera Rice</span><span class="price">57</span></div>
+      <div class="item"><span class="name">059   - Fried Rice</span><span class="price">85</span></div>
+      <div class="item"><span class="name">060   - Curd Rice</span><span class="price">55</span></div>
+      <div class="item"><span class="name">061   - Vegetable Noodle</span><span class="price">99</span></div>
+    </div>
+
+    <!-- South Recipe -->
+    <h2>South Recipe</h2>
+    <div class="menu-section">
+      <div class="item"><span class="name">062   - Idli (3pcs)</span><span class="price">45</span></div>
+      <div class="item"><span class="name">063   - Pongal</span><span class="price">55</span></div>
+      <div class="item"><span class="name">064   - Masala Idli</span><span class="price">60</span></div>
+      <div class="item"><span class="name">065   - Millet Upma</span><span class="price">55</span></div>
+    </div>
+
+    <!-- Sandwich -->
+    <h2>Sandwich</h2>
+    <div class="menu-section">
+      <div class="item"><span class="name">066   - Vegetable Sandwich</span><span class="price">45</span></div>
+      <div class="item"><span class="name">067   - Vegetable Cheese Sandwich</span><span class="price">59</span></div>
+      <div class="item"><span class="name">068   - Toasted Vegetable Sandwich</span><span class="price">55</span></div>
+      <div class="item"><span class="name">069   - Toasted Vegetable Cheese Sandwich</span><span class="price">69</span></div>
+      <div class="item"><span class="name">070   - Cheese Toast</span><span class="price">58</span></div>
+      <div class="item"><span class="name">071   - Butter Toast</span><span class="price">35</span></div>
+      <div class="item"><span class="name">072   - Butter Toast Jam</span><span class="price">39</span></div>
+    </div>
+
+    <!-- Drinks -->
+    <h2>Drinks</h2>
+    <div class="menu-section">
+      <div class="item"><span class="name">073   - Fresh Lemon Soda</span><span class="price">59</span></div>
+      <div class="item"><span class="name">074   - Jaljeera Soda/Water</span><span class="price">39</span></div>
+      <div class="item"><span class="name">075   - Coke/Fanta/Sprite</span><span class="price">21</span></div>
+      <div class="item"><span class="name">076   - Mineral Water / Soda Water</span><span class="price">21</span></div>
+      <div class="item"><span class="name">077   - Orange Juice</span><span class="price">45</span></div>
+      <div class="item"><span class="name">078   - Watermelon Juice</span><span class="price">42</span></div>
+      <div class="item"><span class="name">079   - Pineapple Juice</span><span class="price">42</span></div>
+      <div class="item"><span class="name">080   - Ganga Jamuna (Mosambi)</span><span class="price">52</span></div>
+      <div class="item"><span class="name">081   - Pomegranate Juice</span><span class="price">65</span></div>
+      <div class="item"><span class="name">082   - Filter Coffee</span><span class="price">35</span></div>
+      <div class="item"><span class="name">083   - Hot Lemon with Ginger Tea</span><span class="price">45</span></div>
+      <div class="item"><span class="name">084   - Lassi (Plain/Sweet/Salt)</span><span class="price">35</span></div>
+      <div class="item"><span class="name">085   - Butter Milk</span><span class="price">35</span></div>
+      <div class="item"><span class="name">086   - Plain Tea</span><span class="price">29</span></div>
+      <div class="item"><span class="name">087   - Masala Tea</span><span class="price">32</span></div>
+      <div class="item"><span class="name">088   - Iced Lemon Tea</span><span class="price">39</span></div>
+      <div class="item"><span class="name">089   - Mango Lassi</span><span class="price">48</span></div>
+      <div class="item"><span class="name">090   - Banana Lassi</span><span class="price">48</span></div>
+    </div>
+
+    <!-- Dessert -->
+    <h2>Dessert</h2>
+    <div class="menu-section">
+      <div class="item"><span class="name">091   - Gulab Jamoon (2pc)</span><span class="price">49</span></div>
+      <div class="item"><span class="name">092   - Rasgulla (2pc)</span><span class="price">30</span></div>
+    </div>
+  </div>
+</body>
+</html>
